@@ -1,0 +1,18 @@
+[package]
+name = "tur-actix-web"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.9"
+
+# Сериализация (для работы с JSON)
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Работа с асинхронностью
+tokio = { version = "1.40", features = ["full"] }
+
+# Логирование (чтобы видеть запросы в консоли)
+env_logger = "0.11"
+log = "0.4"
